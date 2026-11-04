@@ -1,18 +1,18 @@
 # Full-text access index
 
-This index provides source links and author-reported full-text access status for the 121 studies in the evidence map. It contains 57 records marked `Publicly accessible` and 64 marked `Not publicly accessible`.
+This index lists source links and author-reported access to the full text of the 121 studies. It contains 57 records marked `Publicly accessible` and 64 marked `Not publicly accessible`.
 
 [Machine-readable JSON](../data/full_text_access.json) | [Evidence workbook](../evidence.xlsx) | [Repository overview](../README.md)
 
 ## Provenance and scope
 
-The access fields were extracted on 2026-09-24 from the author-supplied `literature_index_public_access.xlsx`, worksheet `Literature Index`. The source workbook is not included because its other study-extraction fields represent a different table version. Use `evidence.xlsx` for the current study-level evidence and reliability coding.
+The access metadata was extracted on 2026-09-24 from the author's `literature_index_public_access.xlsx`, worksheet `Literature Index`. That workbook is not included because its other extraction fields belong to a different version of the evidence table. Use `evidence.xlsx` for the current study evidence and reliability coding.
 
 Source-workbook SHA-256: `a69f9cc9f1702a1d6c7bd639bde72ea3f5dff2da81fb9e09e08dff9e7390f7d0`.
 
-Study IDs and citation DOIs were matched against the local reference index. For the two records lacking a DOI in that older index, author, year, and title were checked. The same EML identifiers are now the `Study ID` column in the revised evidence workbook. Match records by this identifier; the access labels and source citations below retain their 24 September 2026 snapshot. The revised scientific citations and coding are in `evidence.xlsx`; PDF access and redistribution decisions remain in this index and the PDF manifest.
+Study IDs and citation DOIs were checked against the local reference index. The two records without a DOI in that index were matched by author, year and title. The EML identifiers correspond to the `Study ID` column in the revised evidence workbook. Use them to match records across files. Access labels and citations here retain the 24 September 2026 snapshot; revised citations and scientific coding are in `evidence.xlsx`. This index and the PDF manifest record access and redistribution decisions.
 
-The evidence-workbook linkage was updated for release `v2026.11.04`. The 57/64 access labels were not re-assessed in this publication step. Public full-text access is distinct from the availability of complete paired learning data assessed by the evidence table's `Public data` field.
+The reference to the evidence workbook was updated for release `v2026.11.04`, with the 57/64 access labels unchanged and not reassessed. These labels describe access to the article. The evidence table's `Public data` field assesses whether complete paired learning data are available.
 
 ## Interpretation
 
@@ -158,6 +158,6 @@ The evidence-workbook linkage was updated for release `v2026.11.04`. The 57/64 a
 
 ## Repository PDF copies
 
-The [PDF collection](../public_pdfs/README.md) provides direct downloads, attribution, license links, and file checksums for the included subset. Original access labels above are unchanged; a public-access label alone does not authorize redistributing a local PDF.
+The [PDF collection](../public_pdfs/README.md) has download links, attribution, licenses and checksums for the included files. The access labels above are unchanged. Public reading access alone does not establish permission to redistribute the PDF.
 
-The current collection contains **42 uploaded PDFs**, including 8 noncommercial-license files after the author confirmed noncommercial academic use. **15 publicly accessible candidates are not uploaded**, and **64 other records lack confirmed public access in the source table**. PDF status, links and license conditions are retained in [the access JSON](../data/full_text_access.json) and [the PDF manifest](../public_pdfs/manifest.json). The revised evidence workbook uses columns AB–AD for uncertainty decision use, calibration/coverage and public paired-data availability; PDF-management fields are no longer appended to that scientific table. See the PDF manifest for the complete list of withheld files and their reasons.
+The collection contains 42 uploaded PDFs. Of these, 8 have noncommercial licenses and were included after the author confirmed noncommercial academic use. Another 15 publicly accessible candidates are not uploaded, and the source table does not confirm public access for 64 other records. [The access JSON](../data/full_text_access.json) and [the PDF manifest](../public_pdfs/manifest.json) record PDF status, links and license conditions. In the revised evidence workbook, columns AB–AD describe uncertainty decision use, calibration/coverage and public paired-data availability; PDF-management fields are no longer part of that table. The PDF manifest lists every withheld file and the reason for withholding it.

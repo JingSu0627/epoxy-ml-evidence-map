@@ -1,13 +1,13 @@
 # Licensed article PDFs
 
-This directory contains **42 article PDFs** selected from the 57 publicly accessible records in the supplied access table. **15 local files are withheld** for the reasons listed below.
+This collection contains 42 article PDFs from the 57 records marked publicly accessible in the supplied access table. The reasons for withholding the other 15 local files are listed below.
 
 [Main evidence table](../evidence.xlsx) | [Complete access index](../docs/full_text_access.md) | [License and checksum manifest](manifest.json)
 
 ## Conditions and provenance
 
 - Attribution: credit the original authors and publications listed below and within each PDF, retain their copyright and license notices, and link to the stated license and source.
-- PDFs are byte-identical copies of the inspected local files. Only filenames were shortened to Study IDs. No pages, figures, notices, or contents were edited.
+- The PDFs match the inspected local files byte for byte. Filenames were shortened to Study IDs; pages, figures, notices and contents are unchanged.
 - Each article retains its own license. This collection does not relicense third-party work or override figure-specific credit lines and exclusions. Follow the license of each file rather than assuming a repository-wide license applies.
 - CC BY permits reuse with attribution; CC BY-SA additionally requires share-alike licensing of adaptations. Where CC BY-NC or CC BY-NC-ND is listed, use is restricted to noncommercial purposes; ND also prohibits distributing adaptations.
 - This is an academic literature collection, not an endorsement of the papers' findings or a substitute for checking the original source and any corrections or retractions.

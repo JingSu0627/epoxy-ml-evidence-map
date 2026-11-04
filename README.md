@@ -1,31 +1,31 @@
 # Epoxy-ML Evidence Map
 
-Study-level evidence supporting *Machine Learning for Epoxy Materials: Data Representation, Model Reliability, and Applications*.
+This repository contains the study-level evidence for the review *Machine Learning for Epoxy Materials: Data Representation, Model Reliability, and Applications*.
 
-**121 studies · 34 evidence fields · Revision dated 3 November 2026 · [Release v2026.11.04](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04)**
+The evidence table covers 121 studies in 34 fields. The revision dated 3 November 2026 is available in [release v2026.11.04](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04).
 
-## Download and inspect
+## Downloads
 
 | Resource | Contents |
 |---|---|
-| **[Download evidence.xlsx](https://github.com/JingSu0627/epoxy-ml-evidence-map/raw/refs/heads/main/evidence.xlsx)** | Current evidence table and coding guide; one row per study |
-| **[Download the correction workbook](https://github.com/JingSu0627/epoxy-ml-evidence-map/raw/refs/heads/main/revisions/Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx)** | 17 revision areas and 411 detailed issue records covering 121 studies |
+| [Evidence workbook](https://github.com/JingSu0627/epoxy-ml-evidence-map/raw/refs/heads/main/evidence.xlsx) | Current evidence table and coding guide, with one row per study |
+| [Correction workbook](https://github.com/JingSu0627/epoxy-ml-evidence-map/raw/refs/heads/main/revisions/Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx) | 17 revision areas and 411 detailed records covering 121 studies |
 | [Coding guide](docs/coding_guide.md) | Field definitions, validation tiers, evidence statuses and adjudication procedure |
-| [Recomputed statistical summaries](docs/statistical_summary.md) | Model families, assigned tiers, validation/UQ/availability counts and denominators |
-| [Revision summary](revisions/revision_summary.md) | Main changes and their interpretation, with links to supporting records |
+| [Statistical summaries](docs/statistical_summary.md) | Model-family frequencies and validation, uncertainty and availability counts, with their denominators |
+| [Revision summary](revisions/revision_summary.md) | Changes to the evidence table, their interpretation and supporting records |
 | [Evidence CSV](data/evidence.csv) · [Evidence JSON](data/evidence.json) · [Correction CSV](revisions/study_level_changes.csv) | Values exported directly from the two published workbooks |
-| [Full-text access index](docs/full_text_access.md) · [Licensed PDFs (42)](public_pdfs/README.md) | Companion access and licensing records |
-| [Version and provenance](docs/version_and_provenance.md) · [Publication manifest](release_manifest.json) | Source-file identities, publication changes and SHA-256 checksums |
+| [Full-text access index](docs/full_text_access.md) · [Licensed PDFs (42)](public_pdfs/README.md) | Article access links and licensing information |
+| [Version and provenance](docs/version_and_provenance.md) · [Publication manifest](release_manifest.json) | Source files, publication history and SHA-256 checksums |
 
-Use the [versioned release](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04) when citing the data; the `main` download links above follow the current repository version.
+Cite the [versioned release](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04) when referring to the data. The `main` download links above point to the current repository files.
 
-## Scope and revision
+## About the evidence map
 
-The map covers machine learning for epoxy-material property prediction, state assessment, formulation and process optimization, and simulation acceleration. The revised workbook retains the 121-study corpus and separates evaluation boundaries, prospective evidence generation, experimental feedback and uncertainty assessment.
+The review covers property prediction, state assessment, formulation and process optimization, and simulation acceleration for epoxy materials. The workbook retains all 121 studies. Its fields distinguish evaluation boundaries from the procedures used to generate new evidence, and record experimental feedback and uncertainty assessment separately.
 
-The 3 November revision adds dedicated evidence locators and adjudication notes. The correction workbook records substantive recoding, field separation, reporting-status clarification and selected descriptive corrections. Its 411 entries are not 411 independent scientific errors. [Version provenance](docs/version_and_provenance.md) explains the original 27-column comparison baseline and the preceding 30-column public workbook.
+Each study has source locations and notes explaining its coding decisions. The 411 correction entries cover substantive recoding, separated fields, reporting-status clarifications and selected descriptive changes; they should not be interpreted as 411 independent scientific errors. [Version provenance](docs/version_and_provenance.md) explains how the original 27-column comparison table relates to the previous 30-column public workbook.
 
-The following search-status section is retained verbatim from the preceding public version. Current study identifiers and record-origin assignments are provided in the revised evidence table; this publication does not reconstruct unavailable historical search or screening records.
+The search-status section below retains the wording of the preceding public version. The revised evidence table now identifies each study and its record origin. Historical search or screening records remain unavailable where noted; they have not been reconstructed for this publication.
 
 ## Literature search and selection status
 
@@ -51,9 +51,9 @@ The reported arithmetic is consistent: `465 - 192 = 273`, `273 - 155 = 118`, and
 
 Before describing the search as reproducible, provide the complete executed query for each database, searched fields, platform/collection, exact search date, date/language/document-type filters, deduplication procedure, inclusion and exclusion criteria, stage-specific screening counts and reasons, and the procedure actually used to resolve uncertain cases. Also reconcile the three additional records with the original search cutoff. Do not reconstruct historical search strings or screening decisions from the final corpus alone.
 
-## Study identification and evidence fields
+## Study identifiers and fields
 
-`Study ID` supplies stable identifiers EML-001–EML-121. `Record origin` distinguishes 118 database-identified records from EML-119, EML-120 and EML-121, the three reviewer-recommended additions. Their full citations are in the workbook. Match the evidence, corrections, access index and PDF manifest by `Study ID`; spreadsheet row numbers are version-specific locators.
+`Study ID` identifies each record as EML-001–EML-121. `Record origin` distinguishes the 118 database-identified studies from the three reviewer-recommended additions, EML-119, EML-120 and EML-121. Full citations are in the workbook. Use `Study ID` to match records across the evidence table, corrections, access index and PDF manifest. Spreadsheet row numbers apply only to a particular file version.
 
 | Columns | Content |
 |---|---|
@@ -66,11 +66,11 @@ Before describing the search as reproducible, provide the complete executed quer
 | AD–AE | Public paired-data and study-specific code/model-implementation availability |
 | AF–AH | Validation locators, UQ locators, and coding notes/adjudication |
 
-The [coding guide](docs/coding_guide.md) lists all 34 exact field names and criteria. PDF-management information remains in the [access index](docs/full_text_access.md) and [PDF manifest](public_pdfs/manifest.json).
+The [coding guide](docs/coding_guide.md) defines all 34 fields and their coding criteria. The [access index](docs/full_text_access.md) and [PDF manifest](public_pdfs/manifest.json) hold the PDF access and licensing information.
 
 ## Counts and interpretation
 
-Model-family counts use **120 model/analysis studies**, excluding EML-022 (`No standalone predictor`). Each study can belong to several families. Assigned-tier and attribute frequencies use the **full 121-study corpus**, retaining NR, NA and unresolved entries.
+Model-family frequencies use the 120 studies with a model or analysis, excluding EML-022 (`No standalone predictor`). A study can contribute to several families. Tier and attribute frequencies use all 121 studies, including records coded NR, NA or unresolved.
 
 | Model family | Studies | % of 120 |
 |---|---:|---:|
@@ -81,7 +81,7 @@ Model-family counts use **120 model/analysis studies**, excluding EML-022 (`No s
 | Unsupervised methods | 7 | 5.8% |
 | Other | 17 | 14.2% |
 
-These are **237 study-family memberships**. The [complete statistical summary](docs/statistical_summary.md) reports every tier and every controlled-field status.
+The family counts total 237 study-family memberships. Counts for every tier and controlled-field status are in the [complete statistical summary](docs/statistical_summary.md).
 
 | Attribute | Studies coded Yes | % of 121 |
 |---|---:|---:|
@@ -95,43 +95,45 @@ These are **237 study-family memberships**. The [complete statistical summary](d
 | Public data | 48 | 39.7% |
 | Public code | 9 | 7.4% |
 
-Validation and UQ attributes can overlap. The assigned tier provides one summary category per study under the stated precedence rule; it is not a single quality score. In particular, **35 external-validation positives** differ from **seven Tier 4B assignments**. New computational tests are distinguished from measurements of model-selected candidates, and uncertainty computation is distinguished from decision use and calibration evaluation.
+Validation and uncertainty quantification (UQ) attributes can overlap. Tier assignments follow the stated precedence rule to give mutually exclusive summary categories. The tiers are not quality scores. External validation is positive in 35 studies, while seven studies are assigned to Tier 4B. Separate fields record new computational tests and laboratory measurements of model-selected candidates. Uncertainty computation, its use in decisions and evaluation of its calibration are also recorded separately.
 
-The evidence retains **28 Unclear fields across 17 studies**, **nine NR tier assignments** and **two NA tier assignments**. `No`, `Not reported`, `Unclear` and `NA` have distinct definitions. Calibration/coverage is `Not reported` for 119 studies and `NA` for two; the zero-positive count is limited to the reviewed evidence. [Unresolved-field records](data/unresolved_fields.csv) retain the study-specific notes and source locators.
+There are 28 Unclear fields across 17 studies, nine NR tier assignments and two NA tier assignments. The guide distinguishes `No`, `Not reported`, `Unclear` and `NA`. Calibration or coverage evaluation is `Not reported` for 119 studies and `NA` for two, so the zero-positive count applies to the reviewed evidence. The [unresolved-field records](data/unresolved_fields.csv) give the notes and source locations for each case.
 
-## Evidence traceability and corrections
+## Evidence and corrections
 
-The [revision summary](revisions/revision_summary.md) links the main changes to the revised fields. The detailed correction workbook and CSV retain old records, revised records, reasons, evidence locations and change types. Examples central to the validation and UQ reconciliation include:
+The [revision summary](revisions/revision_summary.md) explains changes to the evidence fields. For each entry, the correction workbook and CSV provide the original record, revised record, reason for revision, evidence location and type of change. The validation and UQ revisions include the following cases:
 
-- **EML-086, Liu et al. (2024):** repeated experimental feedback supports Tier 6 and the experimental closed-loop flag; the uncertainty record states the scope of the linked surrogate implementation.
-- **EML-109, Albuquerque et al. (2024), and EML-110, Rothenhäusler et al. (2024):** predictive uncertainty and its use in acquisition or sampling are recorded separately from calibration/coverage evaluation.
-- **EML-001, Jafari et al. (2026):** external validation and prospective experimental testing are both recorded as positive attributes.
-- **EML-115, Shafe et al. (2024):** prospective computational testing is recorded separately from laboratory candidate testing.
-- **EML-087, Jin et al. (2020):** the validation and experimental-verification descriptions identify the tested target and the role of the reported experiments.
+- EML-086, Liu et al. (2024), qualifies for Tier 6 and the experimental closed-loop flag through repeated experimental feedback. Its uncertainty record specifies the scope of the surrogate implementation.
+- EML-109, Albuquerque et al. (2024), and EML-110, Rothenhäusler et al. (2024), record predictive uncertainty and its use in acquisition or sampling separately from calibration or coverage evaluation.
+- EML-001, Jafari et al. (2026), has positive flags for both external validation and prospective experimental testing.
+- EML-115, Shafe et al. (2024), records prospective computational testing separately from laboratory testing of selected candidates.
+- EML-087, Jin et al. (2020), identifies the target tested and the purpose of the reported experiments in its validation and experimental-verification descriptions.
 
-The extraction and adjudication procedure is documented in the coding guide. Repository checks reconcile the supplied evidence table, guide, correction records and exports. Source-specific uncertainty remains explicit, and model-code availability does not imply successful model execution or reproduction.
+The coding guide describes the extraction and adjudication procedure. Repository checks compare the evidence table with the guide, correction records and exports. The study-specific limitations recorded in the table also apply to these summaries. Public code indicates access to an implementation; successful execution and reproduction require separate checks.
 
 ## Reproduce the summaries
 
-Python 3.10 or later and `openpyxl` are required. From the repository directory:
+Use the repository snapshot from release v2026.11.04 for these checks. Its manifest fixes the file hashes, including those of the documentation. Later wording changes on the current branch do not alter that snapshot or its uploaded files.
+
+Python 3.10 or later and `openpyxl` are required. From the downloaded release's repository directory:
 
 ```bash
 python -m pip install -r requirements.txt
 python scripts/reproduce.py
 ```
 
-The default command is read-only. It checks study identifiers and origins, coding-guide totals, controlled fields, correction-to-evidence correspondence, generated exports, publication hashes and preservation of the search-status section.
+The default command reads the files without changing them. It checks study identifiers and origins, coding-guide totals, controlled fields, agreement between the corrections and evidence table, exported files, publication hashes and the unchanged search-status section.
 
-To regenerate the derived CSV, JSON and Markdown views from the workbooks:
+To regenerate the CSV, JSON and Markdown files from the workbooks:
 
 ```bash
 python scripts/reproduce.py --write
 ```
 
-Neither command recodes or saves an Excel workbook. A new evidence revision requires a new reviewed publication manifest and version; editing a workbook alone does not update the frozen publication checksums.
+Both commands leave the Excel workbooks unchanged. A new evidence revision requires a reviewed manifest and a new version, since the existing checksums refer to the files in the published release.
 
 ## Version and access
 
-The manuscript-supporting repository version is **[v2026.11.04](https://github.com/JingSu0627/epoxy-ml-evidence-map/tree/v2026.11.04)**, published on **4 November 2026**. The [release page](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04) contains the two workbooks. The [manifest](release_manifest.json) identifies their source versions and published hashes; the [changelog](CHANGELOG.md) records the repository changes.
+The version supporting the manuscript is [v2026.11.04](https://github.com/JingSu0627/epoxy-ml-evidence-map/tree/v2026.11.04), published on 4 November 2026. Both workbooks are on the [release page](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04). Their source versions and published hashes are listed in the [manifest](release_manifest.json), and repository changes are recorded in the [changelog](CHANGELOG.md).
 
-All **42 previously reviewed PDFs** are retained with their existing attribution, licenses and checksums. The access index remains a dated companion resource and does not establish complete learning-data availability. See the [PDF directory](public_pdfs/README.md) for the conditions applicable to each third-party article.
+The collection retains all 42 previously reviewed PDFs with their attribution, licenses and checksums. The access index records article availability at the stated date; access to an article does not establish access to its complete learning data. The [PDF directory](public_pdfs/README.md) lists the conditions for each third-party article.
