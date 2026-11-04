@@ -1,0 +1,153 @@
+{
+  "evidence_sha256": "30380626d45927e79b76dd465f5a19ff220665c42b5c29edcd31e0a4dd1324e3",
+  "full_corpus": 121,
+  "model_analysis_denominator": 120,
+  "model_family_counts": {
+    "Neural networks": 77,
+    "Tree-based models": 48,
+    "Kernel methods": 35,
+    "Linear/regularized regression": 53,
+    "Unsupervised methods": 7,
+    "Other": 17
+  },
+  "model_family_memberships": 237,
+  "assigned_tier_denominator": 121,
+  "assigned_tier_counts": {
+    "Tier 6": 8,
+    "Tier 5": 20,
+    "Tier 4B": 7,
+    "Tier 4A": 2,
+    "Tier 3B": 1,
+    "Tier 3A": 7,
+    "Tier 2": 0,
+    "Tier 1": 65,
+    "NR": 9,
+    "NA": 2
+  },
+  "incidence_denominator": 121,
+  "attribute_counts": {
+    "External validation": {
+      "Yes": 35,
+      "No": 71,
+      "Not reported": 1,
+      "Unclear": 12,
+      "NA": 2,
+      "Blank": 0
+    },
+    "Prospective experimental validation": {
+      "Yes": 28,
+      "No": 85,
+      "Not reported": 0,
+      "Unclear": 6,
+      "NA": 2,
+      "Blank": 0
+    },
+    "Prospective computational validation": {
+      "Yes": 7,
+      "No": 111,
+      "Not reported": 0,
+      "Unclear": 1,
+      "NA": 2,
+      "Blank": 0
+    },
+    "Closed-loop experimental design": {
+      "Yes": 8,
+      "No": 110,
+      "Not reported": 0,
+      "Unclear": 1,
+      "NA": 2,
+      "Blank": 0
+    },
+    "Predictive uncertainty quantified": {
+      "Yes": 20,
+      "No": 0,
+      "Not reported": 97,
+      "Unclear": 2,
+      "NA": 2,
+      "Blank": 0
+    },
+    "Uncertainty used for decision-making": {
+      "Yes": 14,
+      "No": 4,
+      "Not reported": 101,
+      "Unclear": 0,
+      "NA": 2,
+      "Blank": 0
+    },
+    "Uncertainty calibration or coverage evaluated": {
+      "Yes": 0,
+      "No": 0,
+      "Not reported": 119,
+      "Unclear": 0,
+      "NA": 2,
+      "Blank": 0
+    },
+    "Public data": {
+      "Yes": 48,
+      "No": 40,
+      "Not reported": 28,
+      "Unclear": 5,
+      "NA": 0,
+      "Blank": 0
+    },
+    "Public code": {
+      "Yes": 9,
+      "No": 3,
+      "Not reported": 108,
+      "Unclear": 1,
+      "NA": 0,
+      "Blank": 0
+    }
+  },
+  "record_origins": {
+    "Database-identified": 118,
+    "Reviewer-recommended addition": 3
+  },
+  "split_unit_memberships": {
+    "Chemical family/scaffold": 2,
+    "Formulation": 12,
+    "Not applicable": 7,
+    "Not reported": 27,
+    "Record": 75,
+    "Source": 1
+  },
+  "unclear_fields": 28,
+  "unclear_studies": [
+    "EML-003",
+    "EML-018",
+    "EML-027",
+    "EML-031",
+    "EML-037",
+    "EML-044",
+    "EML-049",
+    "EML-050",
+    "EML-052",
+    "EML-059",
+    "EML-063",
+    "EML-064",
+    "EML-065",
+    "EML-066",
+    "EML-078",
+    "EML-091",
+    "EML-107"
+  ],
+  "nr_tier_studies": [
+    "EML-003",
+    "EML-006",
+    "EML-030",
+    "EML-043",
+    "EML-049",
+    "EML-056",
+    "EML-062",
+    "EML-064",
+    "EML-101"
+  ],
+  "na_tier_studies": [
+    "EML-022",
+    "EML-048"
+  ],
+  "correction_records": 411,
+  "correction_studies": 121,
+  "revision_summary_categories": 17,
+  "correction_controlled_values_checked": 1280
+}

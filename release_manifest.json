@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "publication": {
+    "tag": "v2026.11.04",
+    "date": "2026-11-04",
+    "evidence_revision_date": "2026-11-03",
+    "repository": "https://github.com/JingSu0627/epoxy-ml-evidence-map",
+    "release_url": "https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04"
+  },
+  "source_workbooks": {
+    "evidence": {
+      "filename": "11.3_2_Epoxy_ML_Study_Level_Evidence_Map.xlsx",
+      "sha256": "f2e68c0c290ec9ad2e0978d26adf4da0ef55ea116d1b5ac6a8bb731edf2b0a04"
+    },
+    "corrections": {
+      "filename": "Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx",
+      "sha256": "93f559dbca3adf36a5ddfefb4ffe87b0aa6b32bf830237f2c4de85085cc11d48"
+    }
+  },
+  "publication_metadata_changes": {
+    "evidence.xlsx": [
+      {
+        "sheet": "Coding guide",
+        "cell": "D58",
+        "purpose": "Complete release identity and date"
+      }
+    ],
+    "revisions/Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx": [
+      {
+        "sheet": "Revision summary",
+        "cell": "B5",
+        "purpose": "Published evidence filename"
+      },
+      {
+        "sheet": "Revision summary",
+        "cell": "B35",
+        "purpose": "Published evidence SHA-256"
+      },
+      {
+        "sheet": "Study-level changes",
+        "cell": "A4",
+        "purpose": "Published evidence filename"
+      }
+    ]
+  },
+  "scientific_content_preserved": {
+    "evidence_table_cells": 4114,
+    "evidence_fields": 34,
+    "study_records": 121,
+    "correction_records": 411,
+    "correction_studies": 121,
+    "all_cell_styles_preserved": true
+  },
+  "previous_publication": {
+    "commit": "a089912b27b806d7ab3a434bbea909f6a1c57849",
+    "evidence_sha256": "7e7d83f6c1474fba6eec4cf70d47ef0c478b14d6dea10705fd43698bc44703ae",
+    "comparison_baseline_sha256": "45a5b71d8c9c4a03c0f0f04ac5c0ac2f0e2b5dfe43a8ec9a7590eefd6977c503",
+    "matching_scientific_values": 3146
+  },
+  "protected_search_section": {
+    "file": "README.md",
+    "heading": "Literature search and selection status",
+    "source_commit": "a089912b27b806d7ab3a434bbea909f6a1c57849",
+    "sha256": "75a88f1321d387c88a6d736baee8850f4ad2d14b7853c93ccc068b1e419d59d5"
+  },
+  "verification": {
+    "correction_controlled_values_or_family_sets_checked": 1280,
+    "guide_summary_rows_reconciled": 23,
+    "licensed_pdf_checksums_checked": 42,
+    "relative_links_checked": 94,
+    "access_snapshot_preserved": true,
+    "workbook_metadata_visual_check": "passed",
+    "scope": "Publication consistency and source-preservation checks; no new whole-corpus full-text audit or model execution."
+  },
+  "files": {
+    ".gitattributes": "aaec8fb5625a926cb4a3852e8c44c04b1a1f4a02eaa1b91dfb29b0186774385e",
+    ".gitignore": "2a7db35f1369bec398decf143bf723d553378846fb2affc9798a8eb808bb4d37",
+    "CHANGELOG.md": "56269f632b1e1ea8f0a9e08fcc78f0d664571e4608dc32501cd87bec2b32b9b8",
+    "README.md": "a8ae78668d336f18e7bfc2a254bf58240c75700414ad206274570a9e2a52708c",
+    "data/evidence.csv": "98ef22c94a32d74c614246a4b402b90d2e8b0e9d8c4ee7e2c8b3824bf9417f65",
+    "data/evidence.json": "a503c9aee8c7b64fc9f5aa183e04491bd0b63cd41b73df24ddb46959757b73ad",
+    "data/full_text_access.json": "48584f3b6a1ab3577d9ab1e18afad87f699a24bcaa0bf3ad0384f68d7d7ec6f3",
+    "data/summary_counts.json": "0b6e7550f95d1fd4bf0ea2658452fc9392bd4c76ffc993bdec239a6f149b125d",
+    "data/unresolved_fields.csv": "5a3b46089dce2f3756fa5c0dc5ca190863465dbf11db3cff366bce50c0677c47",
+    "docs/coding_guide.md": "707f5cf0a6bbf18c6c1d4325c1d9d86b75101bdf550125c7f5c8a61c34336670",
+    "docs/full_text_access.md": "5d7e10c6fd0e7bf3ba95731b7c7a94ae2389a142093ec92bb30bdd4699dc2ec9",
+    "docs/statistical_summary.md": "d43dea106720c18a84f4a2f90be65a5a527bf0759ca14209c26f0d52a7807521",
+    "docs/version_and_provenance.md": "f2e49c89f07b49376f59aaf5f0d2f2786651b1d4929266dcb92aae1de2cd6938",
+    "evidence.xlsx": "30380626d45927e79b76dd465f5a19ff220665c42b5c29edcd31e0a4dd1324e3",
+    "public_pdfs/EML-001.pdf": "d21bc0d29079e587cbdd1ea2a7d42bbf1bb119570d2c80a53191538d87fbf9ca",
+    "public_pdfs/EML-006.pdf": "90920cac875d90bd80543a12e11eb55eb6a1c2ac20a3520bd5d3e88a3c04bca1",
+    "public_pdfs/EML-008.pdf": "6732a571f9857347c0e1c4ae53561575e841448cd76990f7170c543a73b8664b",
+    "public_pdfs/EML-011.pdf": "5eae1aa9c1486099bac95d8a0e46087a908945e0ffdd8054fc6f26b023080f8e",
+    "public_pdfs/EML-013.pdf": "03d369b02eecbf747d86138c46e68a44874588dd7e8642d264726193765b43bc",
+    "public_pdfs/EML-016.pdf": "76604b5f7d51a0fbe017524e5daf738f516949272e038ff47a8e5efc81cee6b4",
+    "public_pdfs/EML-018.pdf": "f73ce14f8dac54e1c7fc67112e1ccf5a220364ed34107d8f866238c4fe9a2e7e",
+    "public_pdfs/EML-019.pdf": "6cae2701a9168725a966f803de6d2c9e828d50a24526177f26317bcb99aacf20",
+    "public_pdfs/EML-023.pdf": "0cc6733b46ed95d4dc572aeec1af192cdcfea589e3b589e48a47cc0b7be4047c",
+    "public_pdfs/EML-025.pdf": "bf2ddff8cc78a21548672c54fb57c149d054eaa1883e6d3a92efe5eb578cbc5d",
+    "public_pdfs/EML-027.pdf": "5e7288edeb71e2f452a8a0a892b5c964b55a493b094489282126a3165d083dc5",
+    "public_pdfs/EML-028.pdf": "8121cb19144bfebaf29c732682793ed14a8d3e88bdd12e0362d87531e664e4e2",
+    "public_pdfs/EML-029.pdf": "89133ba0f014f28b3066bd3808c450c3c9e9ca94a3ac4283358c3bf564dcf5b3",
+    "public_pdfs/EML-037.pdf": "625ef530ed07a8b9bc29910214431506a7dc3f80cd9fcb933f31969048855364",
+    "public_pdfs/EML-039.pdf": "101554ebb06ab9680e1e81068f2f64849e8f13113820c1347c8349cd8ba93c43",
+    "public_pdfs/EML-040.pdf": "db40b8074565868b10f5d557a45a4704e7c7549d1203cdfebac6d9264c71530b",
+    "public_pdfs/EML-041.pdf": "2f037156727599a7e35866ddf5c7e7ca7b43f685ab24ba6c28df809f184e382a",
+    "public_pdfs/EML-046.pdf": "21663409806f412b841b1354ca9419c55cea30cacb691c03a4dde32a3b580f7d",
+    "public_pdfs/EML-048.pdf": "a3d8178c340779c26c6990122daf0d72128d9571608a03f270096398e4d5565d",
+    "public_pdfs/EML-049.pdf": "985e78326b4d942cb8257fc060e033660a81dd9b44bd0fbba4ea07a748fd32a1",
+    "public_pdfs/EML-050.pdf": "bd09a98820a01765f26169b17d288cfb4c807f1e20dfc72413961d3fc41d1430",
+    "public_pdfs/EML-052.pdf": "402fed25244155ff969a9cd4be60dc36cda90110b94d9094c6b89da6520a0c5d",
+    "public_pdfs/EML-053.pdf": "b1caa262b18cb8c7db28f0d6ef1542c0e264768580a4af9704458bc7f6177c75",
+    "public_pdfs/EML-057.pdf": "21681f072e09e9fd701cc0913ffb06a0f279ff4113f21026154128dc28111a40",
+    "public_pdfs/EML-059.pdf": "642dd37d7b8eaf9068252e0685445766ac5cdd9227906e103ad79dc2d2100b9d",
+    "public_pdfs/EML-064.pdf": "84730b121fbfc425679b52fda19c30d53238d870b7e78802a7bedc9dfdb5c6a8",
+    "public_pdfs/EML-067.pdf": "c8808049191f498108c512d1720daf16ebd26aa922002ce6748ab7c55caef7b2",
+    "public_pdfs/EML-069.pdf": "c95983b61e0977595b71f6be11e1018984ddf9de42aa79b8245d9e8c4074b05a",
+    "public_pdfs/EML-075.pdf": "4013c8f4e543cfc15eed980bf06af9d8fecce6ab0a82418cac7af0c80c67ada4",
+    "public_pdfs/EML-079.pdf": "c40b04a633f58468f4b3c1ebf98b5d65d066305d245798ebe97d3eb661730171",
+    "public_pdfs/EML-080.pdf": "a8ef4ee9859419ef5a355041e69422d86ba1ab18ba821da4315d0310d3fd8f39",
+    "public_pdfs/EML-086.pdf": "91907264f635333e20b2f1f1a435d13d800772b4420a0b7341ee6014bc5adfc6",
+    "public_pdfs/EML-096.pdf": "3eccc1a9408f70b624871804bafd9fae99b763e884dee3cc9d2c5304fa212198",
+    "public_pdfs/EML-103.pdf": "b0ebfb46af5d086172951ff227d4b4654ed2c947e43725474e05e2baba7b5ce8",
+    "public_pdfs/EML-105.pdf": "7dad3229bef8f92025bff581b188c2abee8ee2898fb2bfad1c775dccf4c80427",
+    "public_pdfs/EML-107.pdf": "6f5be1ce2c740c7ebdce3e3e06a1fb541bdfede4cbfca684b740888246527a50",
+    "public_pdfs/EML-109.pdf": "bbbd627644af14b9b10f5eab8d37d53c2cd8668bf9b5345137571dafe4e6f616",
+    "public_pdfs/EML-110.pdf": "358a3bf4bf7779fbed3c261ad57d19c83a2f2ea58ef0153d7d9b60e72a627adc",
+    "public_pdfs/EML-111.pdf": "d7104879285812f951550f1e138ea5f4190169d07f1fa5cffe698af7393bb412",
+    "public_pdfs/EML-113.pdf": "6ecc0aa43baec14f6c832ced51a85c63ef54e6d00a3ee97879930310c98b465e",
+    "public_pdfs/EML-114.pdf": "a3f7b778d7143553960ced2567c1cffc689694192694b407e36852255937a7cd",
+    "public_pdfs/EML-121.pdf": "27bca50a9cfbd256138a34c85cc22b24b4b74bb0d4a246ae1478549c719faadf",
+    "public_pdfs/README.md": "131c07804428d1625d53ddaeb459888a3c83e97e9c1f57e4b14e8909f9cc75a5",
+    "public_pdfs/manifest.json": "15ff4ee6d68e4cfac06556affb27e070947c5affeac876b47bade42024b12eba",
+    "requirements.txt": "06d28d69e958deafb09f0a44fcae9b548f15e4debc14ebc39aad5f0934856fbf",
+    "revisions/Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx": "5015a39e65509721d478f3c8d7d0848907befb4d035edc5d88056288d78e4dca",
+    "revisions/revision_summary.md": "cf76f3a997f3c0b7cca81888498ff015d324f2cc05e16c2ce8e8da4072236678",
+    "revisions/study_level_changes.csv": "c24c5779efae9b0e2e21a1f288c72a4e8713013bb930a002b868e61d290c8629",
+    "scripts/reproduce.py": "505b8a914a153e7de5b0a4afc0a2bb3eedad918e610a1956bb8ba7b8e8b03cc8"
+  }
+}
