@@ -2,6 +2,8 @@
 
 Generated from the `Revision summary` worksheet of the [correction workbook](Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx). Its **17 revision areas** summarize **411 issue records covering 121 studies** in [study_level_changes.csv](study_level_changes.csv). Issue records include field separation, reporting-status clarification, editorial changes and scientific recoding; 411 is not a count of independent scientific errors.
 
+The November records retain the original field label `External validation`. The field is named `Qualifying independent evaluation` in the updated evidence table. All study-level codes are unchanged.
+
 | Revision area | Original table | Revision made | Interpretation and scope | Supporting records |
 |---|---|---|---|---|
 | Study identification and provenance | 121 studies with existing EML identifiers; no separate record-origin field. | Retained all 121 identifiers and added Record origin. The revised table identifies 118 database-derived records and three reviewer-recommended additions: EML-119, EML-120 and EML-121. | The included corpus is unchanged. Provenance is now recorded separately from each study's scientific data source. | Revised Evidence table A:C; Coding guide rows 4-8. |

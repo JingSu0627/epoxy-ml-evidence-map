@@ -2,14 +2,14 @@
 
 This repository contains the study-level evidence for the review *Machine Learning for Epoxy Materials: Data Representation, Model Reliability, and Applications*.
 
-The evidence table covers 121 studies in 34 fields. The revision dated 3 November 2026 is available in [release v2026.11.04](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04).
+The evidence table covers 121 studies in 34 fields. The revision dated 2 December 2026 is archived in [release v2026.12.02](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.12.02).
 
 ## Downloads
 
 | Resource | Contents |
 |---|---|
-| [Evidence workbook](https://github.com/JingSu0627/epoxy-ml-evidence-map/raw/refs/heads/main/evidence.xlsx) | Current evidence table and coding guide, with one row per study |
-| [Correction workbook](https://github.com/JingSu0627/epoxy-ml-evidence-map/raw/refs/heads/main/revisions/Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx) | 17 revision areas and 411 detailed records covering 121 studies |
+| [Evidence workbook](evidence.xlsx) | Current evidence table and coding guide, with one row per study |
+| [Correction workbook](revisions/Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx) | 17 revision areas and 411 detailed records covering 121 studies |
 | [Coding guide](docs/coding_guide.md) | Field definitions, validation tiers, evidence statuses and adjudication procedure |
 | [Statistical summaries](docs/statistical_summary.md) | Model-family frequencies and validation, uncertainty and availability counts, with their denominators |
 | [Revision summary](revisions/revision_summary.md) | Changes to the evidence table, their interpretation and supporting records |
@@ -17,7 +17,7 @@ The evidence table covers 121 studies in 34 fields. The revision dated 3 Novembe
 | [Full-text access index](docs/full_text_access.md) · [Licensed PDFs (42)](public_pdfs/README.md) | Article access links and licensing information |
 | [Version and provenance](docs/version_and_provenance.md) · [Publication manifest](release_manifest.json) | Source files, publication history and SHA-256 checksums |
 
-Cite the [versioned release](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04) when referring to the data. The `main` download links above point to the current repository files.
+Cite the [versioned release](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.12.02) when referring to the data. The workbook links above follow the branch or tag you are viewing.
 
 ## About the evidence map
 
@@ -61,7 +61,7 @@ Before describing the search as reproducible, provide the complete executed quer
 | D–L | Epoxy system, study data source, record/formulation/specimen counts, inputs, targets, representations and model types |
 | M–S | Splitting, optimization, metrics, uncertainty, validation, experiments and data/code availability |
 | T–V | Controlled model families, split units and assigned summary tier |
-| W–Z | External validation, prospective experimental validation, prospective computational validation and closed-loop experimental design |
+| W–Z | Qualifying independent evaluation, prospective experimental validation, prospective computational validation and closed-loop experimental design |
 | AA–AC | Predictive uncertainty quantified, used in decisions, and evaluated for calibration/coverage |
 | AD–AE | Public paired-data and study-specific code/model-implementation availability |
 | AF–AH | Validation locators, UQ locators, and coding notes/adjudication |
@@ -85,7 +85,7 @@ The family counts total 237 study-family memberships. Counts for every tier and 
 
 | Attribute | Studies coded Yes | % of 121 |
 |---|---:|---:|
-| External validation | 35 | 28.9% |
+| Qualifying independent evaluation | 35 | 28.9% |
 | Prospective experimental validation | 28 | 23.1% |
 | Prospective computational validation | 7 | 5.8% |
 | Closed-loop experimental design | 8 | 6.6% |
@@ -95,7 +95,7 @@ The family counts total 237 study-family memberships. Counts for every tier and 
 | Public data | 48 | 39.7% |
 | Public code | 9 | 7.4% |
 
-Validation and uncertainty quantification (UQ) attributes can overlap. Tier assignments follow the stated precedence rule to give mutually exclusive summary categories. The tiers are not quality scores. External validation is positive in 35 studies, while seven studies are assigned to Tier 4B. Separate fields record new computational tests and laboratory measurements of model-selected candidates. Uncertainty computation, its use in decisions and evaluation of its calibration are also recorded separately.
+Validation and uncertainty quantification (UQ) attributes can overlap. Tier assignments follow the stated precedence rule to give mutually exclusive summary categories. The tiers are not quality scores. Thirty-five studies met the criteria for qualifying independent evaluation. Seven studies were assigned to Tier 4B (Independent external validation). Separate fields record new computational tests and laboratory measurements of model-selected candidates. Uncertainty computation, its use in decisions and evaluation of its calibration are also recorded separately.
 
 There are 28 Unclear fields across 17 studies, nine NR tier assignments and two NA tier assignments. The guide distinguishes `No`, `Not reported`, `Unclear` and `NA`. Calibration or coverage evaluation is `Not reported` for 119 studies and `NA` for two, so the zero-positive count applies to the reviewed evidence. The [unresolved-field records](data/unresolved_fields.csv) give the notes and source locations for each case.
 
@@ -105,7 +105,7 @@ The [revision summary](revisions/revision_summary.md) explains changes to the ev
 
 - EML-086, Liu et al. (2024), qualifies for Tier 6 and the experimental closed-loop flag through repeated experimental feedback. Its uncertainty record specifies the scope of the surrogate implementation.
 - EML-109, Albuquerque et al. (2024), and EML-110, Rothenhäusler et al. (2024), record predictive uncertainty and its use in acquisition or sampling separately from calibration or coverage evaluation.
-- EML-001, Jafari et al. (2026), has positive flags for both external validation and prospective experimental testing.
+- EML-001, Jafari et al. (2026), has positive flags for qualifying independent evaluation and prospective experimental testing.
 - EML-115, Shafe et al. (2024), records prospective computational testing separately from laboratory testing of selected candidates.
 - EML-087, Jin et al. (2020), identifies the target tested and the purpose of the reported experiments in its validation and experimental-verification descriptions.
 
@@ -113,7 +113,7 @@ The coding guide describes the extraction and adjudication procedure. Repository
 
 ## Reproduce the summaries
 
-Use the repository snapshot from release v2026.11.04 for these checks. Its manifest fixes the file hashes, including those of the documentation. Later wording changes on the current branch do not alter that snapshot or its uploaded files.
+Use the repository snapshot from release v2026.12.02 for these checks. Its manifest fixes the file hashes, including those of the documentation. Later wording changes on the current branch do not alter that snapshot or its uploaded files.
 
 Python 3.10 or later and `openpyxl` are required. From the downloaded release's repository directory:
 
@@ -134,6 +134,6 @@ Both commands leave the Excel workbooks unchanged. A new evidence revision requi
 
 ## Version and access
 
-The version supporting the manuscript is [v2026.11.04](https://github.com/JingSu0627/epoxy-ml-evidence-map/tree/v2026.11.04), published on 4 November 2026. Both workbooks are on the [release page](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04). Their source versions and published hashes are listed in the [manifest](release_manifest.json), and repository changes are recorded in the [changelog](CHANGELOG.md).
+The version supporting the revised manuscript is [v2026.12.02](https://github.com/JingSu0627/epoxy-ml-evidence-map/tree/v2026.12.02), dated 2 December 2026. Both workbooks are on the [release page](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.12.02). Their source versions and published hashes are listed in the [manifest](release_manifest.json), and repository changes are recorded in the [changelog](CHANGELOG.md).
 
 The collection retains all 42 previously reviewed PDFs with their attribution, licenses and checksums. The access index records article availability at the stated date; access to an article does not establish access to its complete learning data. The [PDF directory](public_pdfs/README.md) lists the conditions for each third-party article.

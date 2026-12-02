@@ -1,8 +1,8 @@
 # Version and provenance
 
-Release v2026.11.04, published on 4 November 2026, contains the evidence revision dated 3 November 2026.
+Release v2026.12.02 contains the evidence revision dated 2 December 2026. The November snapshot is archived as [v2026.11.04](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04).
 
-[Versioned repository](https://github.com/JingSu0627/epoxy-ml-evidence-map/tree/v2026.11.04) · [Release](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04) · [Machine-readable manifest](../release_manifest.json)
+[Versioned repository](https://github.com/JingSu0627/epoxy-ml-evidence-map/tree/v2026.12.02) · [Release](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.12.02) · [Machine-readable manifest](../release_manifest.json)
 
 ## Release files
 
@@ -19,25 +19,25 @@ The Git tag identifies the repository snapshot, and the manifest records each fi
 
 The verification instructions apply to that tagged snapshot. Later wording edits on the current branch leave the release files and their checksums unchanged.
 
-## Source workbooks and publication metadata
+## December revision and source workbooks
 
-| Supplied source | SHA-256 |
+The published evidence workbook uses the layout and styles of [v2026.11.04](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04). The author-supplied R3 workbook provided the revised column label and the EML-012 adjudication wording. The published corrections workbook uses the November release copy as its source.
+
+| Source workbook | SHA-256 |
 |---|---|
-| `11.3_2_Epoxy_ML_Study_Level_Evidence_Map.xlsx` | `f2e68c0c290ec9ad2e0978d26adf4da0ef55ea116d1b5ac6a8bb731edf2b0a04` |
-| `Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx` | `93f559dbca3adf36a5ddfefb4ffe87b0aa6b32bf830237f2c4de85085cc11d48` |
+| `SI_Epoxy_ML_Study_Level_Evidence_Map_R3.xlsx` (author-supplied R3 evidence workbook) | `ae66de45b934a8a41537ab7a1b42a1dafc1b3f7032fdff74b2737728f5be2e52` |
+| [`evidence.xlsx` from v2026.11.04](https://github.com/JingSu0627/epoxy-ml-evidence-map/blob/v2026.11.04/evidence.xlsx) | `30380626d45927e79b76dd465f5a19ff220665c42b5c29edcd31e0a4dd1324e3` |
+| [Correction workbook from v2026.11.04](https://github.com/JingSu0627/epoxy-ml-evidence-map/blob/v2026.11.04/revisions/Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx) | `5015a39e65509721d478f3c8d7d0848907befb4d035edc5d88056288d78e4dca` |
 
-The published workbooks differ from the supplied source files in four metadata cells:
+- `Evidence table!W1` and the Excel table column were renamed from `External validation` to `Qualifying independent evaluation`. `Evidence table!AF13` uses the new label in the EML-012 note.
+- `Coding guide!A26` and `A76` use the new label. `B58:D58` record the new version.
+- `Revision summary!B35` contains the SHA-256 of the current `evidence.xlsx`. The workbook retains all 411 November correction records and their original wording.
 
-- Evidence workbook, `Coding guide!D58`: the version placeholder was replaced with the release identifier, publication date and URL.
-- Correction workbook, `Revision summary!B5`: the published evidence file was named `evidence.xlsx`.
-- Correction workbook, `Revision summary!B35`: the SHA-256 was updated to match the published evidence file.
-- Correction workbook, `Study-level changes!A4`: the reference was updated to use the published evidence filename.
+The 121 study records retain their scientific values, controlled codes and assigned tiers. The 35 positive records in column W are counted independently of the seven assignments to Tier 4B (Independent external validation). The CSV and JSON exports use `Qualifying independent evaluation` as the column or key name. The evidence JSON declares schema version `3.0` to identify this key change.
 
-All 121 × 34 evidence-table values, scientific codes, summary values, correction entries and cell styles are unchanged. Unaffected parts of the XLSX files are identical byte for byte. The metadata edits account for the different published file hashes. Publication involved no additional full-text review or execution of the studies' models.
+## Baselines for the November correction workbook
 
-## Comparison with the previous public workbook
-
-The preceding public version is available at commit [`a089912b27b806d7ab3a434bbea909f6a1c57849`](https://github.com/JingSu0627/epoxy-ml-evidence-map/tree/a089912b27b806d7ab3a434bbea909f6a1c57849). Its [evidence workbook](https://github.com/JingSu0627/epoxy-ml-evidence-map/blob/a089912b27b806d7ab3a434bbea909f6a1c57849/evidence.xlsx) has SHA-256 `7e7d83f6c1474fba6eec4cf70d47ef0c478b14d6dea10705fd43698bc44703ae`.
+The September public version predating the November release is available at commit [`a089912b27b806d7ab3a434bbea909f6a1c57849`](https://github.com/JingSu0627/epoxy-ml-evidence-map/tree/a089912b27b806d7ab3a434bbea909f6a1c57849). Its [evidence workbook](https://github.com/JingSu0627/epoxy-ml-evidence-map/blob/a089912b27b806d7ab3a434bbea909f6a1c57849/evidence.xlsx) has SHA-256 `7e7d83f6c1474fba6eec4cf70d47ef0c478b14d6dea10705fd43698bc44703ae`.
 
 The baseline used by the correction workbook is `Epoxy_ML_Study_Level_Evidence_Map.xlsx`, SHA-256 `45a5b71d8c9c4a03c0f0f04ac5c0ac2f0e2b5dfe43a8ec9a7590eefd6977c503`. It has 27 columns: `Study ID` and 26 scientific evidence fields. The previous GitHub workbook has those same 26 fields and four PDF-management columns, giving 30 columns. All 3,146 values in the scientific fields match between the two baselines. The EML identifiers were also checked against the access index.
 
@@ -45,8 +45,8 @@ The change from 27 to 34 fields therefore describes the workbooks used in the co
 
 ## Verification and limitations
 
-Checks on the release covered stable identifiers, the 118 + 3 record origins, controlled values and coding-guide counts. They also covered 1,280 comparisons between correction entries and evidence-table values or sets, along with all exports, file hashes, PDF checksums and relative documentation links. The edited workbook metadata was rendered and visually inspected. These checks confirm agreement between the supplied revision and the published files; they do not independently reproduce the studies' models.
+The reproduction script verifies study identifiers, record origins, controlled values and coding-guide counts. It also checks 1,280 comparisons between the November correction entries and evidence-table values or sets, the generated exports, the protected literature-search section and all file hashes in the current manifest. These checks cover publication consistency.
 
 The evidence retains 28 Unclear fields in 17 studies, nine NR tier assignments and two NA tier assignments. The study records explain the remaining limitations. The README's literature-search and selection section retains the exact text of the preceding public version, with its SHA-256 recorded in the manifest. The revised evidence table gives the current origin assignment for each study.
 
-Refer to v2026.11.04 in the manuscript, figures, supporting information and response letter when using this evidence map. This repository publication does not include changes to those submission documents.
+Use v2026.12.02 when citing the revised evidence map.

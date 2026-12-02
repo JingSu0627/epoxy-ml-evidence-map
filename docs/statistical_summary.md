@@ -42,7 +42,7 @@ NR means insufficient evidence to assign a tier; NA means that predictive valida
 
 | Attribute | Yes | No | Not reported | Unclear | NA | Blank | Yes / 121 |
 |---|---|---|---|---|---|---|---|
-| External validation | 35 | 71 | 1 | 12 | 2 | 0 | 28.9% |
+| Qualifying independent evaluation | 35 | 71 | 1 | 12 | 2 | 0 | 28.9% |
 | Prospective experimental validation | 28 | 85 | 0 | 6 | 2 | 0 | 23.1% |
 | Prospective computational validation | 7 | 111 | 0 | 1 | 2 | 0 | 5.8% |
 | Closed-loop experimental design | 8 | 110 | 0 | 1 | 2 | 0 | 6.6% |
@@ -52,7 +52,7 @@ NR means insufficient evidence to assign a tier; NA means that predictive valida
 | Public data | 48 | 40 | 28 | 5 | 0 | 0 | 39.7% |
 | Public code | 9 | 3 | 108 | 1 | 0 | 0 | 7.4% |
 
-The 35 external-validation positives and the seven Tier 4B assignments describe different quantities. Prospective experimental testing (28), prospective computational testing (7) and experimental closed-loop design (8) remain separate attributes. Predictive uncertainty is quantified in 20 studies and informs decisions in 14. Calibration/coverage evaluation is `Not reported` in 119 and `NA` in two; zero positive records does not establish that calibration is impossible or was absent from every inaccessible resource.
+Thirty-five studies met the criteria for qualifying independent evaluation. Seven studies were assigned to Tier 4B (Independent external validation). Prospective experimental testing (28), prospective computational testing (7) and experimental closed-loop design (8) remain separate attributes. Predictive uncertainty is quantified in 20 studies and informs decisions in 14. Calibration/coverage evaluation is `Not reported` in 119 and `NA` in two; zero positive records does not establish that calibration is impossible or was absent from every inaccessible resource.
 
 ## Split-unit memberships
 

@@ -1,5 +1,12 @@
 # Changes
 
+## v2026.12.02, 2 December 2026
+
+- Renamed column W from `External validation` to `Qualifying independent evaluation` and updated the coding guide and the EML-012 validation evidence note.
+- The study-level codes and counts are unchanged. Column W records 35 positive cases, and Tier 4B (Independent external validation) contains seven studies.
+- Regenerated the CSV, JSON and Markdown exports and updated the publication checksums. The evidence JSON uses schema version `3.0` for the renamed key.
+- The [November release](https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04) archives the previous version and the original correction records.
+
 ## Documentation update, 4 November 2026
 
 The project description, README and related prose were edited for clarity. Uploaded files, generated data views and the literature-search and selection section are unchanged. The v2026.11.04 tag and release attachments retain the original publication snapshot.

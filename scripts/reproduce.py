@@ -25,13 +25,13 @@ FAMILIES = ['Neural networks', 'Tree-based models', 'Kernel methods',
 TIERS = ['Tier 6', 'Tier 5', 'Tier 4B', 'Tier 4A', 'Tier 3B', 'Tier 3A',
          'Tier 2', 'Tier 1', 'NR', 'NA']
 STATUSES = ['Yes', 'No', 'Not reported', 'Unclear', 'NA']
-FLAGS = ['External validation', 'Prospective experimental validation',
+FLAGS = ['Qualifying independent evaluation', 'Prospective experimental validation',
          'Prospective computational validation', 'Closed-loop experimental design',
          'Predictive uncertainty quantified', 'Uncertainty used for decision-making',
          'Uncertainty calibration or coverage evaluated', 'Public data', 'Public code']
 CHANGE_LABELS = {
     'Split unit': 'Split unit', 'Assigned tier': 'Assigned tier for summary',
-    'External': 'External validation', 'Prospective experimental': FLAGS[1],
+    'External': FLAGS[0], 'Prospective experimental': FLAGS[1],
     'Prospective computational': FLAGS[2], 'Experimental closed loop': FLAGS[3],
     'Predictive UQ': FLAGS[4], 'Used for decisions': FLAGS[5],
     'Calibration/coverage evaluated': FLAGS[6], 'Public data': FLAGS[7],
@@ -174,7 +174,7 @@ def build_outputs():
     }
     outputs = {
         'data/evidence.csv': csv_bytes(headers, rows),
-        'data/evidence.json': json_bytes({'schema_version': '2.0', 'source': 'evidence.xlsx',
+        'data/evidence.json': json_bytes({'schema_version': '3.0', 'source': 'evidence.xlsx',
                                         'source_sha256': summary['evidence_sha256'], 'records': studies}),
         'data/summary_counts.json': json_bytes(summary),
         'revisions/study_level_changes.csv': csv_bytes(change_headers, changes),
@@ -206,7 +206,7 @@ def build_outputs():
     stats += 'The precedence rule serves the summary table and does not turn the categories into a single model-quality score.\n\n'
     stats += '## Validation, uncertainty and availability\n\n' + table(['Attribute'] + STATUSES + ['Blank', 'Yes / 121'],
         [[f] + [flag_counts[f][k] for k in STATUSES] + [0, f'{100*flag_counts[f]["Yes"]/121:.1f}%'] for f in FLAGS]) + '\n\n'
-    stats += 'The 35 external-validation positives and the seven Tier 4B assignments describe different quantities. '
+    stats += 'Thirty-five studies met the criteria for qualifying independent evaluation. Seven studies were assigned to Tier 4B (Independent external validation). '
     stats += 'Prospective experimental testing (28), prospective computational testing (7) and experimental closed-loop design (8) remain separate attributes. '
     stats += 'Predictive uncertainty is quantified in 20 studies and informs decisions in 14. Calibration/coverage evaluation is `Not reported` in 119 and `NA` in two; '
     stats += 'zero positive records does not establish that calibration is impossible or was absent from every inaccessible resource.\n\n'
@@ -222,6 +222,8 @@ def build_outputs():
     rev += 'Generated from the `Revision summary` worksheet of the [correction workbook](Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx). '
     rev += 'Its **17 revision areas** summarize **411 issue records covering 121 studies** in [study_level_changes.csv](study_level_changes.csv). '
     rev += 'Issue records include field separation, reporting-status clarification, editorial changes and scientific recoding; 411 is not a count of independent scientific errors.\n\n'
+    rev += 'The November records retain the original field label `External validation`. '
+    rev += 'The field is named `Qualifying independent evaluation` in the updated evidence table. All study-level codes are unchanged.\n\n'
     rev += table(revision[9], revision[10:27]) + '\n\n## Comparison scope\n\n'
     rev += '\n\n'.join(str(r[0]) for r in revision[29:32] if r[0])
     rev += '\n\nFor the relationship between the comparison baseline and the previous public workbook, see [version and provenance](../docs/version_and_provenance.md).\n'
@@ -240,7 +242,7 @@ def verify_manifest(summary):
     require(hashlib.sha256(match.group()).hexdigest() == manifest['protected_search_section']['sha256'],
             'Protected search and selection section changed')
     require(summary['evidence_sha256'] == manifest['files']['evidence.xlsx'], 'Manifest evidence mismatch')
-    require(manifest['publication']['tag'] == 'v2026.11.04', 'Unexpected publication tag')
+    require(manifest['publication']['tag'] == 'v2026.12.02', 'Unexpected publication tag')
 
 
 def main():

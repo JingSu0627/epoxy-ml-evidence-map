@@ -1,5 +1,5 @@
 {
-  "evidence_sha256": "30380626d45927e79b76dd465f5a19ff220665c42b5c29edcd31e0a4dd1324e3",
+  "evidence_sha256": "b249257c03ffb6b3a6c8ab95df4f8c0c55a4d906be7087562dc0be58e0a85e65",
   "full_corpus": 121,
   "model_analysis_denominator": 120,
   "model_family_counts": {
@@ -26,7 +26,7 @@
   },
   "incidence_denominator": 121,
   "attribute_counts": {
-    "External validation": {
+    "Qualifying independent evaluation": {
       "Yes": 35,
       "No": 71,
       "Not reported": 1,

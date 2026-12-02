@@ -1,45 +1,42 @@
 {
   "schema_version": "1.0",
   "publication": {
-    "tag": "v2026.11.04",
-    "date": "2026-11-04",
-    "evidence_revision_date": "2026-11-03",
+    "tag": "v2026.12.02",
+    "date": "2026-12-02",
+    "evidence_revision_date": "2026-12-02",
     "repository": "https://github.com/JingSu0627/epoxy-ml-evidence-map",
-    "release_url": "https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04"
+    "release_url": "https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.12.02"
   },
   "source_workbooks": {
     "evidence": {
-      "filename": "11.3_2_Epoxy_ML_Study_Level_Evidence_Map.xlsx",
-      "sha256": "f2e68c0c290ec9ad2e0978d26adf4da0ef55ea116d1b5ac6a8bb731edf2b0a04"
+      "filename": "SI_Epoxy_ML_Study_Level_Evidence_Map_R3.xlsx",
+      "sha256": "ae66de45b934a8a41537ab7a1b42a1dafc1b3f7032fdff74b2737728f5be2e52",
+      "role": "Author-supplied R3 wording"
+    },
+    "published_evidence_base": {
+      "filename": "evidence.xlsx",
+      "sha256": "30380626d45927e79b76dd465f5a19ff220665c42b5c29edcd31e0a4dd1324e3",
+      "tag": "v2026.11.04"
     },
     "corrections": {
       "filename": "Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx",
-      "sha256": "93f559dbca3adf36a5ddfefb4ffe87b0aa6b32bf830237f2c4de85085cc11d48"
+      "sha256": "5015a39e65509721d478f3c8d7d0848907befb4d035edc5d88056288d78e4dca",
+      "tag": "v2026.11.04"
     }
   },
   "publication_metadata_changes": {
     "evidence.xlsx": [
       {
         "sheet": "Coding guide",
-        "cell": "D58",
-        "purpose": "Complete release identity and date"
+        "cell": "B58:D58",
+        "purpose": "December version and archive URL"
       }
     ],
     "revisions/Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx": [
       {
         "sheet": "Revision summary",
-        "cell": "B5",
-        "purpose": "Published evidence filename"
-      },
-      {
-        "sheet": "Revision summary",
         "cell": "B35",
         "purpose": "Published evidence SHA-256"
-      },
-      {
-        "sheet": "Study-level changes",
-        "cell": "A4",
-        "purpose": "Published evidence filename"
       }
     ]
   },
@@ -67,26 +64,24 @@
     "correction_controlled_values_or_family_sets_checked": 1280,
     "guide_summary_rows_reconciled": 23,
     "licensed_pdf_checksums_checked": 42,
-    "relative_links_checked": 94,
     "access_snapshot_preserved": true,
-    "workbook_metadata_visual_check": "passed",
-    "scope": "Publication consistency and source-preservation checks; no new whole-corpus full-text audit or model execution."
+    "scope": "Release consistency, workbook value and style preservation, generated files, and file hashes."
   },
   "files": {
     ".gitattributes": "aaec8fb5625a926cb4a3852e8c44c04b1a1f4a02eaa1b91dfb29b0186774385e",
     ".gitignore": "2a7db35f1369bec398decf143bf723d553378846fb2affc9798a8eb808bb4d37",
-    "CHANGELOG.md": "56269f632b1e1ea8f0a9e08fcc78f0d664571e4608dc32501cd87bec2b32b9b8",
-    "README.md": "a8ae78668d336f18e7bfc2a254bf58240c75700414ad206274570a9e2a52708c",
-    "data/evidence.csv": "98ef22c94a32d74c614246a4b402b90d2e8b0e9d8c4ee7e2c8b3824bf9417f65",
-    "data/evidence.json": "a503c9aee8c7b64fc9f5aa183e04491bd0b63cd41b73df24ddb46959757b73ad",
+    "CHANGELOG.md": "d8ab1c0e6e38b8061484c089b375b9e81570e572fd3641de3c940e705c56e8fd",
+    "README.md": "17017b371ddc9f59552f006cdea57600f49d42c1ecd23fa50bc68a332d27ed38",
+    "data/evidence.csv": "3016b17072a0d253fc032bf06b80313acbe3883349842d907cd680ae47d5d4ba",
+    "data/evidence.json": "e47fe1b6eaffe8cc02f06d886400a9ca98731974b6c14828fd2494f972283d6b",
     "data/full_text_access.json": "48584f3b6a1ab3577d9ab1e18afad87f699a24bcaa0bf3ad0384f68d7d7ec6f3",
-    "data/summary_counts.json": "0b6e7550f95d1fd4bf0ea2658452fc9392bd4c76ffc993bdec239a6f149b125d",
-    "data/unresolved_fields.csv": "5a3b46089dce2f3756fa5c0dc5ca190863465dbf11db3cff366bce50c0677c47",
-    "docs/coding_guide.md": "707f5cf0a6bbf18c6c1d4325c1d9d86b75101bdf550125c7f5c8a61c34336670",
-    "docs/full_text_access.md": "5d7e10c6fd0e7bf3ba95731b7c7a94ae2389a142093ec92bb30bdd4699dc2ec9",
-    "docs/statistical_summary.md": "d43dea106720c18a84f4a2f90be65a5a527bf0759ca14209c26f0d52a7807521",
-    "docs/version_and_provenance.md": "f2e49c89f07b49376f59aaf5f0d2f2786651b1d4929266dcb92aae1de2cd6938",
-    "evidence.xlsx": "30380626d45927e79b76dd465f5a19ff220665c42b5c29edcd31e0a4dd1324e3",
+    "data/summary_counts.json": "15024857bcc91896237e21dc236721b4da3fd5e5cb03fa722033dba772fda554",
+    "data/unresolved_fields.csv": "132a473408f408f0edff6a5a81b664856c6ada5b6289ffc65658d93f4c4be10e",
+    "docs/coding_guide.md": "2bab687a41133d7fabb97b42abf6a13771f97eb52ce16279ade8877e028889aa",
+    "docs/full_text_access.md": "45fdbe7d5333003a500fd17413bf5386d5f4ed4a802fd83afd633398e62b10cf",
+    "docs/statistical_summary.md": "aa51cab44b11b94c55984522c47fb16f22d7dbb0f72e3afde6903e7168d48478",
+    "docs/version_and_provenance.md": "d0739460ffeb935ffd16298134a04339d5a2565130299b0496f8c67ba5c9c34e",
+    "evidence.xlsx": "b249257c03ffb6b3a6c8ab95df4f8c0c55a4d906be7087562dc0be58e0a85e65",
     "public_pdfs/EML-001.pdf": "d21bc0d29079e587cbdd1ea2a7d42bbf1bb119570d2c80a53191538d87fbf9ca",
     "public_pdfs/EML-006.pdf": "90920cac875d90bd80543a12e11eb55eb6a1c2ac20a3520bd5d3e88a3c04bca1",
     "public_pdfs/EML-008.pdf": "6732a571f9857347c0e1c4ae53561575e841448cd76990f7170c543a73b8664b",
@@ -129,12 +124,32 @@
     "public_pdfs/EML-113.pdf": "6ecc0aa43baec14f6c832ced51a85c63ef54e6d00a3ee97879930310c98b465e",
     "public_pdfs/EML-114.pdf": "a3f7b778d7143553960ced2567c1cffc689694192694b407e36852255937a7cd",
     "public_pdfs/EML-121.pdf": "27bca50a9cfbd256138a34c85cc22b24b4b74bb0d4a246ae1478549c719faadf",
-    "public_pdfs/README.md": "131c07804428d1625d53ddaeb459888a3c83e97e9c1f57e4b14e8909f9cc75a5",
+    "public_pdfs/README.md": "a08885f12fffa8f31167c5f5c7ca7d7eb7549d54d45c8008785ac85478321aba",
     "public_pdfs/manifest.json": "15ff4ee6d68e4cfac06556affb27e070947c5affeac876b47bade42024b12eba",
     "requirements.txt": "06d28d69e958deafb09f0a44fcae9b548f15e4debc14ebc39aad5f0934856fbf",
-    "revisions/Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx": "5015a39e65509721d478f3c8d7d0848907befb4d035edc5d88056288d78e4dca",
-    "revisions/revision_summary.md": "cf76f3a997f3c0b7cca81888498ff015d324f2cc05e16c2ce8e8da4072236678",
+    "revisions/Evidence_Table_Corrections_for_Reviewers_2026-11-03.xlsx": "090e86b51b431934e5c87698bb881ed9b7ea7c5a87e54e139c6b28834683aeba",
+    "revisions/revision_summary.md": "ead00e3c2f01cdc80197483e36df89da0c2993cf9712b9cdc317feea73299d58",
     "revisions/study_level_changes.csv": "c24c5779efae9b0e2e21a1f288c72a4e8713013bb930a002b868e61d290c8629",
-    "scripts/reproduce.py": "505b8a914a153e7de5b0a4afc0a2bb3eedad918e610a1956bb8ba7b8e8b03cc8"
+    "scripts/reproduce.py": "88098f62b48414853768baeecfc362cb5310a6489f54e5c9d5e2d2845936119c"
+  },
+  "reviewer_3_clarification": {
+    "old_field": "External validation",
+    "new_field": "Qualifying independent evaluation",
+    "evidence_table_cells": [
+      "W1",
+      "AF13"
+    ],
+    "coding_guide_cells": [
+      "A26",
+      "A76"
+    ],
+    "excel_table_column": "W",
+    "study_level_codes_preserved": true,
+    "evidence_json_schema_version": "3.0"
+  },
+  "previous_release": {
+    "tag": "v2026.11.04",
+    "release_url": "https://github.com/JingSu0627/epoxy-ml-evidence-map/releases/tag/v2026.11.04",
+    "evidence_sha256": "30380626d45927e79b76dd465f5a19ff220665c42b5c29edcd31e0a4dd1324e3"
   }
 }
